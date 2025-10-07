@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="阿里云OSS额度监控"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 存储使用情况 -->
+    <TextView
+        android:id="@+id/storageTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="存储使用情况"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvStorageUsage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="存储使用量：--"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/storageTitle"
+        android:layout_marginTop="8dp" />
+
+    <!-- 流量使用情况 -->
+    <TextView
+        android:id="@+id/trafficTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="流量使用情况"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvStorageUsage"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvTrafficRemaining"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="本月剩余流量：--"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/trafficTitle"
+        android:layout_marginTop="8dp" />
+
+    <!-- 缓存管理 -->
+    <TextView
+        android:id="@+id/cacheTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="本地缓存管理"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTrafficRemaining"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvCacheSize"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="缓存大小：--"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cacheTitle"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvCacheFileCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="缓存文件数：--"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvCacheSize"
+        android:layout_marginTop="4dp" />
+
+    <!-- 操作按钮 -->
+    <Button
+        android:id="@+id/btnClearCache"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="清理所有缓存"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvCacheFileCount"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnRefresh"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="刷新信息"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnClearCache"
+        android:layout_marginTop="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Housing Listings</string>
+    
+    <!-- 添加这些字符串资源 -->
+    <string name="floor_format">楼层: %s</string>
+    <string name="rent_format">租金: ¥%s</string>
+    <string name="area_format">面积: %s㎡</string>
+    <string name="phone_format">电话: %s</string>
+
+    <string name="storage_usage_format">存储使用量：%1$sGB / %2$sGB</string>
+    <string name="traffic_remaining_format">本月剩余流量：%1$sGB / %2$sGB</string>
+    <string name="cache_size_format">缓存大小：%s MB</string>
+    <string name="cache_file_count_format">缓存文件数：%s 个</string>
+    <string name="file_count_format">%d 个文件</string>
+</resources>

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 地址输入 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="地址"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入地址"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 楼栋号输入 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="楼栋号"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etBuildingNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入楼栋号"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 楼层输入 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="楼层（格式：当前楼层/总楼层）"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etFloor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="例如：5/18 表示5楼共18层"
+                android:inputType="text"
+                android:digits="0123456789/"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 面积输入 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="面积 (平方米)"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etArea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入面积"
+                android:inputType="numberDecimal"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 价格输入和价格单位 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="价格"
+                    android:textSize="14sp"
+                    android:textColor="#666" />
+
+                <EditText
+                    android:id="@+id/etPrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="请输入价格"
+                    android:inputType="numberDecimal"
+                    android:background="@drawable/edittext_background" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="价格单位"
+                    android:textSize="14sp"
+                    android:textColor="#666" />
+
+                <Spinner
+                    android:id="@+id/spPriceUnit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edittext_background" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 房源类型选择 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="房源类型"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <Spinner
+                android:id="@+id/spPropertyType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 电话号码输入 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="联系电话"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入联系电话"
+                android:inputType="phone"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 房源描述 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="房源描述"
+                android:textSize="14sp"
+                android:textColor="#666" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:gravity="top"
+                android:hint="请输入房源描述信息"
+                android:inputType="textMultiLine"
+                android:background="@drawable/edittext_background" />
+        </LinearLayout>
+
+        <!-- 图片区域标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="房源图片"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- 添加图片按钮 -->
+        <Button
+            android:id="@+id/btnAddPictures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="添加图片"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF" />
+
+        <!-- 图片预览区域 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvImageList"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"
+            android:background="#f8f8f8" />
+
+        <!-- 🟢 新增：视频区域标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="房源视频"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- 🟢 新增：添加视频按钮 -->
+        <Button
+            android:id="@+id/btnAddVideo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="添加视频"
+            android:backgroundTint="#FF5722"
+            android:textColor="#FFFFFF" />
+
+        <!-- 🟢 新增：视频预览布局 -->
+        <LinearLayout
+            android:id="@+id/videoPreviewLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#f8f8f8"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone">
+
+            <!-- 视频缩略图 -->
+            <ImageView
+                android:id="@+id/videoThumbnail"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:background="#e0e0e0"
+                android:src="@android:drawable/ic_media_play" />
+
+            <!-- 视频信息和操作按钮 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+
+                <!-- 视频信息 -->
+                <TextView
+                    android:id="@+id/videoInfoText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="视频信息"
+                    android:textSize="14sp"
+                    android:textColor="#666"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- 移除视频按钮 -->
+                <Button
+                    android:id="@+id/btnRemoveVideo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="移除视频"
+                    android:textSize="12sp"
+                    android:backgroundTint="#F44336"
+                    android:textColor="#FFFFFF" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- 分享按钮 -->
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="分享房源"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#9C27B0"
+            android:textColor="#FFFFFF"
+            android:visibility="gone" />
+
+        <!-- 按钮区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btnSaveDraft"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF9800"
+                android:textColor="#FFFFFF"
+                android:text="保存草稿" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"
+                android:text="正式保存" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
